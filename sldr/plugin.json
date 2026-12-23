@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "byteowlz.sldr",
+	"version": "0.1.0",
+	"title": "Slides",
+	"description": "Browse the sldr slide library and create, build and preview decks."
+}
